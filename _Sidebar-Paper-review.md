@@ -1,4 +1,4 @@
-* Home
+* [Home](https://github.com/ReoMozzi/AI/wiki)
 
 ***
 
