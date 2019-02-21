@@ -13,4 +13,4 @@
 ***
 
 * DL framework analysis & Background
-1. [Background] RDMA
+1. [[background] RDMA](https://github.com/ReoMozzi/AI/wiki/%5BBackground%5D-RDMA)
